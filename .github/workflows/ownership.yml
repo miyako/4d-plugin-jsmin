@@ -9,7 +9,7 @@ on:
       - 'tests/ownership/**'
       - '.github/workflows/ownership.yml'
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - '4DPlugin.cpp'
       - '4DPlugin.h'
